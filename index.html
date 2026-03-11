@@ -4,6 +4,28 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Kinesiólogo Williams Muñoz · Atención Domiciliaria</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+  <link rel="apple-touch-icon" href="favicon.png"/>
+
+  <!-- Open Graph (WhatsApp / redes sociales) -->
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="Kinesiólogo Williams Muñoz · Atención a Domicilio"/>
+  <meta property="og:description" content="Kinesiología integral a domicilio en Rancagua y alrededores. 10 años de experiencia en Geriatría, Neurorehabilitación y Musculoesquelético. Calificación 5.0 ⭐ en Google. Agenda tu visita por WhatsApp."/>
+  <meta property="og:image" content="favicon.png"/>
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+  <meta property="og:locale" content="es_CL"/>
+
+  <!-- Twitter Card (también usada por algunos clientes) -->
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="Kinesiólogo Williams Muñoz · Atención a Domicilio"/>
+  <meta name="twitter:description" content="Kinesiología integral a domicilio en Rancagua y alrededores. 10 años de experiencia en Geriatría, Neurorehabilitación y Musculoesquelético. Calificación 5.0 ⭐ en Google."/>
+  <meta name="twitter:image" content="favicon.png"/>
+
+  <!-- SEO básico -->
+  <meta name="description" content="Kinesiología integral a domicilio en Rancagua, Machalí, Olivar, Graneros, Doñihue, Coinco y Codegua. Kinesiólogo Williams Muñoz, 10 años de experiencia. Rehabilitación geriátrica, neurológica y musculoesquelética."/>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -41,8 +63,19 @@
       transition: box-shadow 0.3s;
     }
     nav.scrolled { box-shadow: 0 2px 24px rgba(28,46,58,0.08); }
-    .nav-logo {
-      font-family: 'Cormorant Garamond', serif;
+    .nav-favicon {
+      width: 28px; height: 28px;
+      object-fit: contain;
+      border-radius: 6px;
+      vertical-align: middle;
+      margin-right: 0.4rem;
+    }
+    .badge-favicon {
+      width: 16px; height: 16px;
+      object-fit: contain;
+      border-radius: 4px;
+      vertical-align: middle;
+    }
       font-size: 1.25rem; font-weight: 600;
       color: var(--navy); letter-spacing: 0.02em;
     }
@@ -505,7 +538,10 @@
 
 <!-- NAV -->
 <nav id="nav">
-  <div class="nav-logo">Williams <span>Muñoz</span> · Kinesiólogo</div>
+  <div class="nav-logo">
+    <img src="favicon.png" class="nav-favicon" alt=""/>
+    Williams <span>Muñoz</span> · Kinesiólogo
+  </div>
   <div class="nav-links">
     <a href="#sobre">Sobre mí</a>
     <a href="#servicios">Especialidades</a>
@@ -519,7 +555,7 @@
 <section class="hero">
   <div class="hero-content">
     <div class="hero-badge">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <img src="favicon.png" class="badge-favicon" alt=""/>
       Atención a domicilio · Rancagua y alrededores
     </div>
     <h1>Kinesiología <em>integral</em><br>en la comodidad<br>de tu hogar</h1>
@@ -816,7 +852,10 @@
 
 <!-- FOOTER -->
 <footer>
-  <div class="footer-logo">Williams <span>Muñoz</span> · Kinesiólogo</div>
+  <div class="footer-logo">
+    <img src="favicon.png" style="width:24px;height:24px;object-fit:contain;border-radius:5px;vertical-align:middle;margin-right:0.5rem;" alt=""/>
+    Williams <span>Muñoz</span> · Kinesiólogo
+  </div>
   <p>© 2025 · Kinesiología Integral a Domicilio · Rancagua, O'Higgins</p>
 </footer>
 
