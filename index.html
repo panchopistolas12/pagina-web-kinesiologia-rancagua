@@ -9,20 +9,20 @@
   <link rel="icon" type="image/png" href="favicon.png"/>
   <link rel="apple-touch-icon" href="favicon.png"/>
 
-  <!-- Open Graph (WhatsApp / redes sociales) -->
   <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://chopistolas12.github.io/"/>
   <meta property="og:title" content="Kinesiólogo Williams Muñoz · Atención a Domicilio"/>
   <meta property="og:description" content="Kinesiología integral a domicilio en Rancagua y alrededores. 10 años de experiencia en Geriatría, Neurorehabilitación y Musculoesquelético. Calificación 5.0 ⭐ en Google. Agenda tu visita por WhatsApp."/>
-  <meta property="og:image" content="favicon.png"/>
-  <meta property="og:image:width" content="1200"/>
-  <meta property="og:image:height" content="630"/>
+  <meta property="og:image" content="https://chopistolas12.github.io/favicon.png"/>
+  <meta property="og:image:width" content="2048"/>
+  <meta property="og:image:height" content="2100"/>
   <meta property="og:locale" content="es_CL"/>
 
-  <!-- Twitter Card (también usada por algunos clientes) -->
+  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image"/>
   <meta name="twitter:title" content="Kinesiólogo Williams Muñoz · Atención a Domicilio"/>
   <meta name="twitter:description" content="Kinesiología integral a domicilio en Rancagua y alrededores. 10 años de experiencia en Geriatría, Neurorehabilitación y Musculoesquelético. Calificación 5.0 ⭐ en Google."/>
-  <meta name="twitter:image" content="favicon.png"/>
+  <meta name="twitter:image" content="https://chopistolas12.github.io/favicon.png"/>
 
   <!-- SEO básico -->
   <meta name="description" content="Kinesiología integral a domicilio en Rancagua, Machalí, Olivar, Graneros, Doñihue, Coinco y Codegua. Kinesiólogo Williams Muñoz, 10 años de experiencia. Rehabilitación geriátrica, neurológica y musculoesquelética."/>
@@ -255,6 +255,39 @@
       display: flex; align-items: center; justify-content: center;
     }
     .about-icon-big { font-size: 6rem; opacity: 0.25; }
+    .about-decorative {
+      display: flex; flex-direction: column;
+      align-items: center; gap: 0.8rem;
+      text-align: center; padding: 1rem;
+    }
+    .about-deco-line {
+      width: 40px; height: 1.5px;
+      background: var(--sage);
+    }
+    .about-deco-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem; font-weight: 300;
+      color: var(--navy); letter-spacing: 0.05em;
+    }
+    .about-deco-sub {
+      font-size: 0.75rem; font-weight: 600;
+      letter-spacing: 0.12em; text-transform: uppercase;
+      color: var(--sage-dk); margin-top: -0.4rem;
+    }
+    .about-deco-stats {
+      display: flex; align-items: center; gap: 1.2rem;
+      margin-top: 0.4rem;
+    }
+    .about-deco-stats > div { display: flex; flex-direction: column; align-items: center; gap: 0.15rem; }
+    .about-deco-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.8rem; font-weight: 600; color: var(--navy); line-height: 1;
+    }
+    .about-deco-label { font-size: 0.7rem; color: var(--muted); }
+    .about-deco-divider {
+      width: 1px; height: 36px;
+      background: rgba(122,158,142,0.4);
+    }
     .about-quote-card {
       position: absolute; bottom: 2rem; left: 2rem; right: 2rem;
       background: var(--navy); border-radius: 16px; padding: 1.4rem;
@@ -524,13 +557,41 @@
     /* ── RESPONSIVE ── */
     @media (max-width: 860px) {
       .hero { grid-template-columns: 1fr; }
-      .hero-visual { height: 340px; }
-      .hero-content { padding: 5rem 6vw 3rem; }
+      .hero-visual { height: 420px; }
+      .hero-content { padding: 5rem 6vw 2rem; }
       .about, .coverage, .contact { grid-template-columns: 1fr; gap: 2.5rem; }
       .about-visual { height: 300px; }
       .nav-links { display: none; }
       .reviews-header { flex-direction: column; align-items: flex-start; }
       .reviews-score { text-align: left; }
+
+      /* Hero foto en móvil: más pequeña, arriba, sin tapar la cara */
+      .hero-doctor-photo {
+        height: 78%;
+        max-width: 55%;
+        bottom: 80px;
+      }
+
+      /* Card en móvil: abajo centrada, sin tapar al doctor */
+      .hero-card {
+        right: 50%;
+        transform: translateX(50%);
+        bottom: 1rem;
+        width: min(300px, 90%);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero-visual { height: 380px; }
+      .hero-doctor-photo {
+        height: 70%;
+        max-width: 60%;
+        bottom: 90px;
+      }
+      .hero-card {
+        padding: 1rem;
+      }
+      .stat-num { font-size: 1.4rem; }
     }
   </style>
 </head>
@@ -627,7 +688,19 @@
   </div>
   <div class="about-visual reveal">
     <div class="about-visual-inner">
-      <div class="about-icon-big">🩺</div>
+      <div class="about-decorative">
+        <div class="about-deco-line"></div>
+        <p class="about-deco-text">Kinesiólogo</p>
+        <p class="about-deco-sub">Sector Público · 10 años</p>
+        <div class="about-deco-line"></div>
+        <div class="about-deco-stats">
+          <div><span class="about-deco-num">5.0</span><span class="about-deco-label">★ Google</span></div>
+          <div class="about-deco-divider"></div>
+          <div><span class="about-deco-num">23</span><span class="about-deco-label">Reseñas</span></div>
+          <div class="about-deco-divider"></div>
+          <div><span class="about-deco-num">10</span><span class="about-deco-label">Años exp.</span></div>
+        </div>
+      </div>
     </div>
     <div class="about-quote-card">
       <p class="about-quote">"La constancia y el entorno familiar son clave en la recuperación. Tu hogar es el mejor espacio terapéutico."</p>
