@@ -219,8 +219,11 @@
     /* ── SOBRE MÍ ── */
     .about {
       padding: 6rem 8vw;
-      display: grid; grid-template-columns: 1fr 1fr;
-      gap: 5rem; align-items: center;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: auto auto;
+      gap: 2rem 5rem;
+      align-items: start;
     }
     .section-eyebrow {
       font-size: 0.75rem; font-weight: 600; letter-spacing: 0.12em;
@@ -292,12 +295,20 @@
       position: absolute; bottom: 2rem; left: 2rem; right: 2rem;
       background: var(--navy); border-radius: 16px; padding: 1.4rem;
     }
-    .about-quote {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 1rem; font-style: italic;
-      color: rgba(255,255,255,0.85); line-height: 1.6; margin-bottom: 0.6rem;
+    .about > .reveal:first-child { grid-row: 1 / 3; align-self: center; }
+    .about-quote-standalone {
+      background: var(--navy);
+      border-radius: 18px; padding: 1.6rem 1.8rem;
+      grid-column: 2;
     }
-    .about-quote-author { font-size: 0.75rem; color: var(--sage-lt); }
+    .about-quote-standalone .about-quote {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.05rem; font-style: italic;
+      color: rgba(255,255,255,0.85); line-height: 1.65; margin-bottom: 0.7rem;
+    }
+    .about-quote-standalone .about-quote-author {
+      font-size: 0.78rem; color: var(--sage-lt);
+    }
 
     /* ── ESPECIALIDADES ── */
     .services {
@@ -559,7 +570,10 @@
       .hero { grid-template-columns: 1fr; }
       .hero-visual { height: 420px; }
       .hero-content { padding: 5rem 6vw 2rem; }
-      .about, .coverage, .contact { grid-template-columns: 1fr; gap: 2.5rem; }
+      .about { grid-template-columns: 1fr; grid-template-rows: auto; gap: 2rem; }
+      .about > .reveal:first-child { grid-row: auto; }
+      .about-quote-standalone { grid-column: 1; }
+      .coverage, .contact { grid-template-columns: 1fr; gap: 2.5rem; }
       .about-visual { height: 300px; }
       .nav-links { display: none; }
       .reviews-header { flex-direction: column; align-items: flex-start; }
@@ -689,12 +703,10 @@
   <div class="about-visual reveal">
     <div class="about-visual-inner">
       <div class="about-decorative">
-        <div class="about-deco-line"></div>
         <p class="about-deco-text">Kinesiólogo</p>
         <p class="about-deco-sub">Sector Público · 10 años</p>
-        <div class="about-deco-line"></div>
         <div class="about-deco-stats">
-          <div><span class="about-deco-num">5.0</span><span class="about-deco-label">★ Google</span></div>
+          <div><span class="about-deco-num">5.0★</span><span class="about-deco-label">Google</span></div>
           <div class="about-deco-divider"></div>
           <div><span class="about-deco-num">23</span><span class="about-deco-label">Reseñas</span></div>
           <div class="about-deco-divider"></div>
@@ -702,10 +714,10 @@
         </div>
       </div>
     </div>
-    <div class="about-quote-card">
-      <p class="about-quote">"La constancia y el entorno familiar son clave en la recuperación. Tu hogar es el mejor espacio terapéutico."</p>
-      <p class="about-quote-author">— Williams Muñoz, Kinesiólogo</p>
-    </div>
+  </div>
+  <div class="about-quote-standalone reveal">
+    <p class="about-quote">"La constancia y el entorno familiar son clave en la recuperación. Tu hogar es el mejor espacio terapéutico."</p>
+    <p class="about-quote-author">— Williams Muñoz, Kinesiólogo</p>
   </div>
 </section>
 
